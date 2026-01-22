@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>PIETRO COMUNICA LTDA</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background: #0f0f0f;
+            color: #f2f2f2;
+            line-height: 1.6;
+        }
+        section {
+            padding: 80px 10%;
+        }
+        h1, h2, h3 {
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        h2 {
+            color: #ff4d00;
+            margin-bottom: 30px;
+        }
+        p {
+            max-width: 900px;
+        }
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #111, #1a1a1a);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .hero h1 {
+            font-size: 56px;
+            color: #ff4d00;
+        }
+        .hero p {
+            font-size: 18px;
+            margin: 20px 0 40px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 15px 35px;
+            border: 2px solid #ff4d00;
+            color: #ff4d00;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+            width: fit-content;
+        }
+        .btn:hover {
+            background: #ff4d00;
+            color: #0f0f0f;
+        }
+        .about img {
+            margin-top: 40px;
+            max-width: 100%;
+            border-radius: 6px;
+            filter: grayscale(100%);
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+        .card {
+            border-left: 3px solid #ff4d00;
+            padding-left: 20px;
+        }
+        .process span {
+            color: #ff4d00;
+            font-weight: bold;
+        }
+        .contact {
+            min-height: 100vh;
+            background: #ff4d00;
+            color: #0f0f0f;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .contact h2 {
+            color: #0f0f0f;
+        }
+        footer {
+            padding: 30px 10%;
+            background: #0a0a0a;
+            font-size: 14px;
+            color: #888;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<!-- 1. Главный экран -->
+<section class="hero" id="hero">
+    <h1>PIETRO COMUNICA LTDA</h1>
+    <p>
+        Conectamos operações, pessoas e dados para sustentar negócios modernos.
+        Atuamos no suporte administrativo, serviços de telemarketing e gestão operacional,
+        transformando processos complexos em estruturas eficientes, mensuráveis e escaláveis.
+    </p>
+    <a href="#contact" class="btn">Contatos</a>
+</section>
+
+<!-- 2. Про нас -->
+<section class="about" id="about">
+    <h2>Além do suporte tradicional</h2>
+    <p>
+        A PIETRO COMUNICA LTDA nasce da necessidade real de empresas que precisam operar com precisão,
+        velocidade e controle. Trabalhamos no suporte administrativo e operacional com foco em execução,
+        não apenas em teoria. Nossa atuação integra comunicação, processos internos e atendimento,
+        garantindo continuidade, organização e clareza na rotina empresarial.
+        Cada solução é construída de acordo com o fluxo real do cliente, e não com modelos genéricos.
+    </p>
+    <img src="https://images.unsplash.com/photo-1579389083078-4e7018379f7e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8ODh8fGNvbXB1dGVyfGVufDB8fDB8fHww" alt="Processos e tecnologia">
+</section>
+
+<!-- 3. Сервисы -->
+<section id="services">
+    <h2>O que estruturamos para o seu negócio</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Suporte Administrativo Integrado</h3>
+            <p>
+                Organizamos rotinas administrativas, controle de informações e fluxos internos.
+                Atuamos para reduzir retrabalho, falhas de comunicação e perda de dados.
+                O resultado é uma operação mais limpa, previsível e auditável.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Serviços de Telemarketing Estratégico</h3>
+            <p>
+                Desenvolvemos operações de telemarketing focadas em relacionamento e conversão.
+                Trabalhamos com roteiros personalizados, análise de resultados e melhoria contínua.
+                Não é volume de chamadas, é qualidade de contato.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Gestão de Serviços de Apoio</h3>
+            <p>
+                Estruturamos serviços de apoio operacional e administrativo conforme a demanda real.
+                Atuamos na coordenação, padronização e acompanhamento dos processos.
+                Isso garante consistência mesmo em operações complexas.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 4. Преимущества -->
+<section id="advantages">
+    <h2>Por que empresas confiam em nós</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Operação sob medida</h3>
+            <p>
+                Cada estrutura é desenhada a partir da realidade do cliente,
+                respeitando seu tamanho, mercado e momento.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Foco em execução</h3>
+            <p>
+                Menos discurso, mais entrega.
+                Trabalhamos com metas claras, prazos definidos e acompanhamento constante.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Visão sistêmica</h3>
+            <p>
+                Entendemos o negócio como um ecossistema.
+                Ajustar um processo impacta toda a operação — e é assim que atuamos.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 5. Наш процесс -->
+<section class="process" id="process">
+    <h2>Como estruturamos o trabalho</h2>
+    <div class="grid">
+        <div class="card">
+            <h3><span>01.</span> Diagnóstico Operacional</h3>
+            <p>
+                Analisamos processos, gargalos e necessidades reais da operação.
+            </p>
+        </div>
+        <div class="card">
+            <h3><span>02.</span> Estruturação e Implementação</h3>
+            <p>
+                Criamos fluxos, rotinas e métodos funcionais e aplicáveis.
+            </p>
+        </div>
+        <div class="card">
+            <h3><span>03.</span> Acompanhamento e Ajustes</h3>
+            <p>
+                Monitoramos resultados e ajustamos continuamente para máxima eficiência.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 6. Контакты -->
+<section class="contact" id="contact">
+    <h2>Vamos estruturar sua operação?</h2>
+    <p>
+        Se sua empresa precisa de suporte administrativo, telemarketing ou organização operacional,
+        estamos prontos para conversar. Entre em contato por e-mail e descreva sua necessidade —
+        a clareza do primeiro contato já faz parte do processo.
+    </p>
+    <p>
+        <strong>Email:</strong> team@pietrocomunica.agency<br>
+        <strong>Endereço:</strong> Rua Henry Ford 161 APT 201, 20520-150 Rio De Janeiro
+    </p>
+</section>
+
+<!-- 8. Футер -->
+<footer>
+    © 2026 PIETRO COMUNICA LTDA — Business Support & Administrative Services
+</footer>
+
+</body>
+</html>
